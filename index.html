@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+
+    <title>Víctor Díaz Martín</title>
+</head>
+
+
+<body>
+    
+
+
+    <div class="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo"><span class="v">V</span>íctor.</h1>
+                <ul id="sidemenu">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#work">Portfolio</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                    <i class="fa-regular fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+
+            <div class="header-text">
+                <p>Desarrollador Multiplataforma</p>
+                <h1>Hola, Soy <span class="v">Víctor</span> <br>Díaz Martín</h1>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="about" id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="profilepic.PNG" alt="">
+                </div>
+
+                <div class="about-col-2">
+                    <h1 class="sub-title">Sobre mí</h1>
+                    <p>Estudiante de Desarrollo de Aplicaciones Multiplataforma con una fuerte vocación por la tecnología y el desarrollo de software. 
+                        Me apasiona aprender, mejorar cada día y enfrentar nuevos retos técnicos. Actualmente busco una oportunidad laboral que me permita 
+                        adquirir experiencia real, aportar mis conocimientos y seguir creciendo profesionalmente dentro del sector tecnológico.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Habilidades</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experiencia</p>
+                        <p class="tab-links" onclick="opentab('education')">Educación</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Diseño</span><br>Estética de Web/Apps</li>
+                            <li><span>Desarrollo Web</span><br>Desarrollo de Websites</li>
+                            <li><span>Desarrollo App</span><br>Desarrollo de Aplicaciones</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Noviembre 2026</span><br>Nombre de la empresa</li>
+                            <li><span>Noviembre 2026</span><br>Nombre de la empresa</li>
+                            <li><span>Noviembre 2026</span><br>Nombre de la empresa</li>
+                            <li><span>Noviembre 2026</span><br>Nombre de la empresa</li>                           
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>
+                            <li><span>Octubre 2026</span><br>Nombre del título</li>                          
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">Mis Servicios</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Diseño Web</h2>
+                    <p>Te cojo y te diseño los sitios web más rechulones que hayas visto
+                        en tu puta vida nen.
+                    </p>
+                    <a href="#">Leer más</a>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h2>Desarrollo Apps</h2>
+                    <p>Te cojo y te crep las aplicaciones más dinámicas que hayas usado
+                        en toda tu existencia chaval.
+                    </p>
+                    <a href="#">Leer más</a>
+                </div>
+
+                <div>
+                    <i class="fa-regular fa-face-rolling-eyes"></i>
+                    <h2>Masaje chollo</h2>
+                    <p>Si no te gusta lo que hago pues te puedo dar un masaje por un módico
+                        precio, venga que necesito el dinero.
+                    </p>
+                    <a href="#">Leer más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="portfolio" id="work">
+        <div class="container">
+            <h1 class="sub-title">Mis proyectos</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="apps.png" alt="">
+                    <div class="layer">
+                        <h3>App de Escalada</h3>
+                        <p>Una app diseñada para acompañar al escalador en sus entrenamientos.
+                            Descárgala ya en la Play Store y la AppStore.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>                      
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="apps1.png" alt="">
+                    <div class="layer">
+                        <h3>Diseño de Apps Diversas</h3>
+                        <p>La importancia de desarrollar aplicaciones al alcance de todos y todas, 
+                            teniendo en cuenta las necesidades especiales de las diferentes personas.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                        
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="apps2.png" alt="">
+                    <div class="layer">
+                        <h3>Diario Personal</h3>
+                        <p>Una App totalmente gratuita diseñada para que todos y todas puedan
+                            confiar sus asuntos más personales sintiéndose seguros.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>                       
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">Ver Más</a>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="contact" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contacto</h1>
+                    <p><i class="fa-regular fa-envelope"></i> victordiamar8@gmail.com</p>
+                    <p><i class="fa-brands fa-whatsapp"></i> +34 644 014 564</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href=""><i class="fa-brands fa-github"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="" class="btn btn2" download>Descargar CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="name" placeholder="Nombre" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <textarea name="message" id="message" rows="6" placeholder="Mensaje"></textarea>
+                        <button type="submit" class="btn btn2">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; Víctor. 2026</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script>
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+
+
+
+
+
+
+
+    
+</body>
+</html>
